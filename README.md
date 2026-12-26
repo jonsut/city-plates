@@ -88,23 +88,23 @@ Ranked by the last ten years. Both figures are the same city measured against it
 | 4 | [Tokyo](#tokyo) | **+2.7°C** | +0.2°C | humid subtropical, typhoon season |
 | 5 | [Paris](#paris) | **+2.5°C** | +0.6°C | temperate, a little more continental than London |
 | 6 | [Moscow](#moscow) | **+2.5°C** | -0.5°C | deep continental, the widest seasonal swing |
-| 7 | [London](#london) | **+2.2°C** | +0.5°C | maritime temperate, and the one on the profile |
+| 7 | [London](#london) | **+2.3°C** | +0.5°C | maritime temperate, and the one on the profile |
 | 8 | [Jakarta](#jakarta) | **+2.2°C** | +0.6°C | equatorial monsoon, southern side |
-| 9 | [Cairo](#cairo) | **+1.8°C** | +0.7°C | hot desert, almost no rain |
-| 10 | [Sydney](#sydney) | **+1.8°C** | +1.3°C | humid subtropical, seasons inverted |
+| 9 | [Sydney](#sydney) | **+1.8°C** | +1.3°C | humid subtropical, seasons inverted |
+| 10 | [Cairo](#cairo) | **+1.8°C** | +0.7°C | hot desert, almost no rain |
 | 11 | [Singapore](#singapore) | **+1.8°C** | +0.2°C | equatorial, barely a season to speak of |
-| 12 | [Lagos](#lagos) | **+1.6°C** | -0.6°C | tropical monsoon, near the equator |
-| 13 | [New York](#new-york) | **+1.6°C** | -0.3°C | humid continental, east-coast maritime |
+| 12 | [New York](#new-york) | **+1.7°C** | -0.3°C | humid continental, east-coast maritime |
+| 13 | [Lagos](#lagos) | **+1.7°C** | -0.6°C | tropical monsoon, near the equator |
 | 14 | [Nairobi](#nairobi) | **+1.5°C** | +1.2°C | tropical highland, just south of the equator |
 | 15 | [Beijing](#beijing) | **+1.5°C** | -0.0°C | continental monsoon, cold winters and hot summers |
 | 16 | [Sao Paulo](#sao-paulo) | **+1.3°C** | -0.1°C | subtropical highland, southern hemisphere |
 | 17 | [Reykjavik](#reykjavik) | **+1.0°C** | +0.8°C | sub-Arctic, and its 1940s were unusually warm |
-| 18 | [Los Angeles](#los-angeles) | **+0.6°C** | -0.5°C | Mediterranean, and drought-prone |
-| 19 | [Cape Town](#cape-town) | **+0.6°C** | +0.5°C | Mediterranean, seasons inverted |
+| 18 | [Cape Town](#cape-town) | **+0.6°C** | +0.5°C | Mediterranean, seasons inverted |
+| 19 | [Los Angeles](#los-angeles) | **+0.6°C** | -0.5°C | Mediterranean, and drought-prone |
 | 20 | [Delhi](#delhi) | **-0.5°C** | +1.4°C | monsoon, and among the hottest big cities |
 | 21 | [Lima](#lima) | **-1.5°C** | +0.0°C | coastal desert, cooled by the Humboldt current |
 
-Last updated with data to 19 December 2026. 0 monthly values changed in this run.
+Last updated with data to 20 December 2026. 21 monthly values changed in this run.
 
 ### Mexico City
 
@@ -138,25 +138,25 @@ Last updated with data to 19 December 2026. 0 monthly values changed in this run
 
 <img src="plates/jakarta.svg" alt="Jakarta monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
 
-### Cairo
-
-<img src="plates/cairo.svg" alt="Cairo monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
-
 ### Sydney
 
 <img src="plates/sydney.svg" alt="Sydney monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
+
+### Cairo
+
+<img src="plates/cairo.svg" alt="Cairo monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
 
 ### Singapore
 
 <img src="plates/singapore.svg" alt="Singapore monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
 
-### Lagos
-
-<img src="plates/lagos.svg" alt="Lagos monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
-
 ### New York
 
 <img src="plates/new-york.svg" alt="New York monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
+
+### Lagos
+
+<img src="plates/lagos.svg" alt="Lagos monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
 
 ### Nairobi
 
@@ -174,13 +174,13 @@ Last updated with data to 19 December 2026. 0 monthly values changed in this run
 
 <img src="plates/reykjavik.svg" alt="Reykjavik monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
 
-### Los Angeles
-
-<img src="plates/los-angeles.svg" alt="Los Angeles monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
-
 ### Cape Town
 
 <img src="plates/cape-town.svg" alt="Cape Town monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
+
+### Los Angeles
+
+<img src="plates/los-angeles.svg" alt="Los Angeles monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
 
 ### Delhi
 
