@@ -90,8 +90,8 @@ Ranked by the last ten years. Both figures are the same city measured against it
 | 6 | [Moscow](#moscow) | **+2.5°C** | -0.5°C | deep continental, the widest seasonal swing |
 | 7 | [London](#london) | **+2.3°C** | +0.5°C | maritime temperate, and the one on the profile |
 | 8 | [Jakarta](#jakarta) | **+2.2°C** | +0.6°C | equatorial monsoon, southern side |
-| 9 | [Sydney](#sydney) | **+1.8°C** | +1.3°C | humid subtropical, seasons inverted |
-| 10 | [Cairo](#cairo) | **+1.8°C** | +0.7°C | hot desert, almost no rain |
+| 9 | [Cairo](#cairo) | **+1.8°C** | +0.7°C | hot desert, almost no rain |
+| 10 | [Sydney](#sydney) | **+1.8°C** | +1.3°C | humid subtropical, seasons inverted |
 | 11 | [Singapore](#singapore) | **+1.8°C** | +0.2°C | equatorial, barely a season to speak of |
 | 12 | [New York](#new-york) | **+1.7°C** | -0.3°C | humid continental, east-coast maritime |
 | 13 | [Lagos](#lagos) | **+1.7°C** | -0.6°C | tropical monsoon, near the equator |
@@ -104,7 +104,7 @@ Ranked by the last ten years. Both figures are the same city measured against it
 | 20 | [Delhi](#delhi) | **-0.5°C** | +1.4°C | monsoon, and among the hottest big cities |
 | 21 | [Lima](#lima) | **-1.5°C** | +0.0°C | coastal desert, cooled by the Humboldt current |
 
-Last updated with data to 24 December 2026. 21 monthly values changed in this run.
+Last updated with data to 25 December 2026. 21 monthly values changed in this run.
 
 ### Mexico City
 
@@ -138,13 +138,13 @@ Last updated with data to 24 December 2026. 21 monthly values changed in this ru
 
 <img src="plates/jakarta.svg" alt="Jakarta monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
 
-### Sydney
-
-<img src="plates/sydney.svg" alt="Sydney monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
-
 ### Cairo
 
 <img src="plates/cairo.svg" alt="Cairo monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
+
+### Sydney
+
+<img src="plates/sydney.svg" alt="Sydney monthly temperature anomalies from 1940 to 2026, one column per year and one row per month" width="900">
 
 ### Singapore
 
