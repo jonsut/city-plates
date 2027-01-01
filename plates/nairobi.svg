@@ -1081,6 +1081,18 @@
 <rect class="nairobi4" x="820" y="153" width="7" height="7" rx="2"/>
 <rect class="nairobi4" x="820" y="162" width="7" height="7" rx="2"/>
 <rect class="nairobi4" x="820" y="171" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="72" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="81" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="90" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="99" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="108" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="117" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="126" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="135" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="144" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="153" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="162" width="7" height="7" rx="2"/>
+<rect class="nairobi-void" x="829" y="171" width="7" height="7" rx="2"/>
 <text class="note" x="46" y="198">Monthly mean of the daily maximum, against this city's own 1961-1990 average</text>
 <text class="note end" x="785.4" y="198">Cooler</text>
 <rect class="nairobi0" x="791.4" y="192" width="7" height="7" rx="2"/>
